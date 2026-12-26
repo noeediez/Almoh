@@ -1,7 +1,7 @@
 {
   "headers": [
     {
-      "source": "/(telas|futon|sillon|silla|detalles)/(.*)",
+      "source": "/(telas|futon|sillon|silla|detalles|local)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
